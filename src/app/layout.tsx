@@ -11,7 +11,7 @@ export const viewport = {
 
 export const metadata: Metadata = {
   title: 'Web3 Wingman MVP',
-  description: 'Track Web3 projects via X & post on Farcaster',
+  description: 'Track web3 projects via X & post on Farcaster',
   icons: {
     icon: [
       { url: '/favicon.ico', type: 'image/x-icon' }
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     'fc:frame:button:3': 'Track on Base',
     'fc:frame:input:text': 'Enter project handle (e.g., @MorphLayer)',
     'fc:frame:input:required': 'true',
-    'fc:frame:post-url': 'https://bead-mvp.vercel.app/frame',
+    'fc:frame:post-url': 'https://bead-app.vercel.app/home-dashboard',
     'fc:frame:post-button-text': 'Cast Update',
     'fc:frame:image': '/hero.png',
     'fc:frame:state-hash': 'web3-wingman-v1',
