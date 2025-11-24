@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Sentiment from 'sentiment';
 import BaseTxButton from '@/components/common/BaseTxButton';
+import ShareButton from '@/components/common/ShareButton';
 import BottomTabNavigation from '@/components/common/BottomTabNavigation';
 
 type TabType = 'summary' | 'post-gen' | 'track';
